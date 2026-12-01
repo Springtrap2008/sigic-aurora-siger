@@ -1,4 +1,4 @@
-#  - Sistema Inteligente de Gerenciamento da Infraestrutura da Colônia
+# SIGIC - Sistema Inteligente de Gerenciamento da Infraestrutura da Colônia
 # Colônia Aurora Siger - Capítulo 1
 # Módulos = vértices | Conexões = arestas | Peso = distância em metros
 # As importações de pandas e dijkstra foram removidas: não são necessárias.
